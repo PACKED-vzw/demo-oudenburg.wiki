@@ -1,3 +1,5 @@
+# Hoe?
+
 1. Beschrijf zowel de collectie als stuk in [Google Sheets](https://www.google.com/sheets/about/) en exporteer deze naar CSV (of maak voor ieder bestand zelf een CSV aan - gebruik geen Excel!).
 2. Zet de CSV's om naar Dublin Core/XML via een aangepaste versie van [CSV2DC](https://github.com/PACKED-vzw/CSV2DC).
 3. Maak een beschrijving voor ieder beeld in CSV en bed ze vervolgens in in de beelden via [ExifTool](http://owl.phy.queensu.ca/~phil/exiftool/).
