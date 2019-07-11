@@ -1,3 +1,5 @@
-1. iets
-2. iets
-3. iets
+1. [beschrijven van stuk en collectie](metadata.md)
+2. [inbedden van metadata in beelden](exiftool.md)
+3. [bestandsidentificatie](droid.md)
+4. [bagIT creëren](bagger.md)
+5. [Optioneel: bagIt zip controleren op bitrot](fixity.md)
