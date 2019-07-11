@@ -2,4 +2,4 @@
 2. [inbedden van metadata in beelden](Inbedden-van-metadata-in-beelden)
 3. [bestandsidentificatie](Bestandsidentificatie)
 4. [bagIT creëren](BagIT-creëren)
-5. [Optioneel: bagIt zip controleren op bitrot](Optioneel:-bagIt-zip-controleren-op-bitrot)
+5. [Optioneel: bagIt zip controleren op bitrot]((Optioneel)-bagIt-zip-controleren-op-bitrot)
