@@ -37,7 +37,8 @@ Volgende velden moeten ingevuld worden (zie het voorbeeld onder de lijst voor de
     xmlns:dcterms="http://purl.org/dc/terms/"
     xsi:schemaLocation="
         http://example.org/oudenburg-dc oudenburg-record.xsd
-        http://purl.org/dc/terms/ http://dublincore.org/schemas/xmls/qdc/2008/02/11/dcterms.xsd">
+        http://purl.org/dc/terms/
+        http://dublincore.org/schemas/xmls/qdc/2008/02/11/dcterms.xsd">
         <dcterms:identifier>[Inventarisnummer]</dcterms:identifier>
         <dcterms:type>PhysicalObject</dcterms:type> <!-- een fysiek stuk wordt beschreven -->
         <dcterms:hasFormat>[Fotonummer]</dcterms:hasFormat>
@@ -89,8 +90,10 @@ Volgende velden moeten ingevuld worden (zie het voorbeeld onder de lijst voor de
     xmlns:cld="http://purl.org/cld/terms/"
     xsi:schemaLocation=
         "http://example.org/oudenburg-dc oudenburg-set.xsd
-        http://purl.org/dc/elements/1.1/ http://dublincore.org/schemas/xmls/qdc/2008/02/11/dc.xsd
-        http://purl.org/dc/terms/ http://dublincore.org/schemas/xmls/qdc/2008/02/11/dcterms.xsd">
+        http://purl.org/dc/elements/1.1/
+        http://dublincore.org/schemas/xmls/qdc/2008/02/11/dc.xsd
+        http://purl.org/dc/terms/
+        http://dublincore.org/schemas/xmls/qdc/2008/02/11/dcterms.xsd">
     <description>
         <dcterms:identifier>[Collectienummer]</dcterms:identifier>
         <dcterms:type>Collection</dcterms:type>
