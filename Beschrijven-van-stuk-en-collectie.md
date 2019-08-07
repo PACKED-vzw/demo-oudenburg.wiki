@@ -39,22 +39,22 @@ Volgende velden moeten ingevuld worden (zie het voorbeeld onder de lijst voor de
         http://example.org/oudenburg-dc oudenburg-record.xsd
         http://purl.org/dc/terms/
         http://dublincore.org/schemas/xmls/qdc/2008/02/11/dcterms.xsd">
-        <dcterms:identifier>[Inventarisnummer]</dcterms:identifier>
-        <dcterms:type>PhysicalObject</dcterms:type> <!-- een fysiek stuk wordt beschreven -->
-        <dcterms:hasFormat>[Fotonummer]</dcterms:hasFormat>
-        <dcterms:title>[Titel]</dcterms:title>
-        <dcterms:description>[Omschrijving]</dcterms:description>
-        <dcterms:created>[Beginjaar]-[Eindjaar]</dcterms:created>
-        <dcterms:spatial>[Straat], [Gemeente]</dcterms:spatial>
-        <dcterms:spatial>Lon:[51.1791107256885], Lat:[3.03144834559732]</dcterms:spatial>
-        <dcterms:medium>Redactionele vorm:[redactionele vorm]</dcterms:medium>
-        <dcterms:medium>Kleur:[kleur]</dcterms:medium>
-        <dcterms:extent>Afmetingen:[Omvang]</dcterms:extent>
-        <dcterms:extent>Conditie:[Conditie]</dcterms:extent>
-        <dcterms:provenance>[Eigenaar]</dcterms:provenance>
-        <dcterms:isReferencedBy>[Publicatie]</dcterms:isReferencedBy>
-        <dcterms:relation>Mondelinge bron:[informatiebron]</dcterms:relation>
-        <dcterms:description>Opmerkingen:[opmerkingen]</dcterms:description>
+    <dcterms:identifier>[Inventarisnummer]</dcterms:identifier>
+    <dcterms:type>PhysicalObject</dcterms:type> <!-- een fysiek stuk wordt beschreven -->
+    <dcterms:hasFormat>[Fotonummer]</dcterms:hasFormat>
+    <dcterms:title>[Titel]</dcterms:title>
+    <dcterms:description>[Omschrijving]</dcterms:description>
+    <dcterms:created>[Beginjaar]-[Eindjaar]</dcterms:created>
+    <dcterms:spatial>[Straat], [Gemeente]</dcterms:spatial>
+    <dcterms:spatial>Lon:[51.1791107256885], Lat:[3.03144834559732]</dcterms:spatial>
+    <dcterms:medium>Redactionele vorm:[redactionele vorm]</dcterms:medium>
+    <dcterms:medium>Kleur:[kleur]</dcterms:medium>
+    <dcterms:extent>Afmetingen:[Omvang]</dcterms:extent>
+    <dcterms:extent>Conditie:[Conditie]</dcterms:extent>
+    <dcterms:provenance>[Eigenaar]</dcterms:provenance>
+    <dcterms:isReferencedBy>[Publicatie]</dcterms:isReferencedBy>
+    <dcterms:relation>Mondelinge bron:[informatiebron]</dcterms:relation>
+    <dcterms:description>Opmerkingen:[opmerkingen]</dcterms:description>
 </record>
 ```
 
