@@ -2,7 +2,7 @@ Er werden twee beschrijvingsschema's ontwikkeld op basis van de aanwezige record
 
 - [Foto's individueel beschrijven](#fotos-individueel-beschrijven)
   - [Voorbeeld record XML](#voorbeeld-record-xml)
-- [Fotocollectie beschrijven](#fotocollectie-beschrijven)
+- [Collecties beschrijven](#collecties-beschrijven)
   - [Voorbeeld collectie XML](#voorbeeld-collectie-xml)
 
 Lees in dit hoofdstuk hoe die schema's ingevuld moeten worden. PACKED ontwikkelt nog een XSLT en/of XQUERY document om de bestaande Souvenhiers-XML's om te zetten naar het beschrijvingsmodel en om CSV's om te zetten naar dit model.
@@ -58,7 +58,7 @@ Volgende velden moeten ingevuld worden (zie het voorbeeld onder de lijst voor de
 </record>
 ```
 
-## Fotocollectie beschrijven
+## Collecties beschrijven
 
 Volgende velden moeten ingevuld worden (zie het voorbeeld onder de lijst voor de structuur van het XML-document):
 
