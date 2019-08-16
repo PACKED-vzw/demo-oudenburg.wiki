@@ -1,4 +1,4 @@
-Je hebt nu een BagIt van je collectie. Digitale bestanden zijn onderhevig aan bitrot, en dit geldt ook voor je BagIt. Zorg dus voor een goede back-upstrategie en controleer regelmatig de integriteit van je bestanden. 
+Je hebt nu een BagIt van je collectie. Digitale bestanden zijn onderhevig aan bitrot, en dit geldt ook voor je BagIt. Zorg dus voor een goede back-upstrategie en controleer regelmatig de integriteit van je bestanden.
 
 ## Enter Fixity
 
@@ -14,7 +14,6 @@ Je kan ervoor opteren om van de volledige bag nog eens checksums te maken en te 
 ### Installeer Fixity
 
 Ga naar [https://www.weareavp.com/products/fixity/](https://www.weareavp.com/products/fixity/) en kies de juiste versie voor je besturingssysteem.
-
 
 ### Gebruik Fixity
 
